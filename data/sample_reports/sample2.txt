@@ -1,1 +1,2 @@
-
+Case Study B: Public Sector Healthcare Trust (Administrative Triage)
+A regional healthcare organisation is currently scaling an automated document-processing and patient triage assistant across six outpatient clinics. Interoperable electronic health record (EHR) APIs and a dedicated cross-functional AI governance committee supported compliance. Primary risks identified include potential algorithmic bias in referral prioritisation and strict regulatory requirements under national data protection laws. Reported outcomes include a 32% faster referral processing time and improved clinician satisfaction.
