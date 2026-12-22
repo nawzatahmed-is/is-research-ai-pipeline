@@ -1,1 +1,2 @@
-
+Case Study A: Regional Manufacturing SME (Supply Chain Optimisation)
+In 2026, a mid-sized manufacturing firm deployed a generative AI and predictive analytics pilot to automate demand forecasting and inventory replenishment. Strong executive sponsorship and a clean cloud-based ERP system enabled rapid integration within four months. However, staff resistance due to lack of AI literacy and concerns over data security with third-party vendors slowed broader rollout. Early pilot metrics demonstrated a 14% reduction in stockouts and a 20% decrease in manual planning hours.
