@@ -1,1 +1,38 @@
-
+[
+  {
+    "organization_or_study": "Case Study A: Regional Manufacturing SME",
+    "sector": "Manufacturing",
+    "ai_adoption_stage": "Pilot",
+    "key_enablers": [
+      "Strong executive sponsorship",
+      "Clean cloud-based ERP system"
+    ],
+    "governance_risks": [
+      "Staff resistance due to lack of AI literacy",
+      "Data security concerns with third-party vendors"
+    ],
+    "business_value_metrics": [
+      "14% reduction in stockouts",
+      "20% decrease in manual planning hours"
+    ],
+    "source_file": "sample1.txt"
+  },
+  {
+    "organization_or_study": "Case Study B: Public Sector Healthcare Trust",
+    "sector": "Healthcare / Public Sector",
+    "ai_adoption_stage": "Scaling",
+    "key_enablers": [
+      "Interoperable electronic health record (EHR) APIs",
+      "Dedicated cross-functional AI governance committee"
+    ],
+    "governance_risks": [
+      "Potential algorithmic bias in referral prioritisation",
+      "Strict national data protection regulatory requirements"
+    ],
+    "business_value_metrics": [
+      "32% faster referral processing time",
+      "Improved clinician satisfaction"
+    ],
+    "source_file": "sample2.txt"
+  }
+]
